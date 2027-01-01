@@ -6,7 +6,7 @@ export default defineConfig({
     id: '/',
     name: 'Malayalam Stories Hub',
     short_name: 'Malayalam Stories',
-    description: 'മലയാളം കഥകളും ലേഖനങ്ങളും',
+    description: 'മലയാളം കഥകളും നോവലുകളും പുരാണകഥകളും',
     dir: 'auto',
     lang: 'ml',
     background_color: '#ffffff',
