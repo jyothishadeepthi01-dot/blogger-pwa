@@ -1,20 +1,20 @@
 
-import { defineConfig } from "@/types/config";
+import { defineConfig } from '@/types/config';
 
 export default defineConfig({
   manifest: {
-    id: "/",
-    name: "Malayalam Stories Hub",
-    short_name: "Malayalam Stories",
-    description: "മലയാളം കഥകളും നോവലുകളും",
-    dir: "auto",
-    lang: "ml",
-    background_color: "#ffffff",
-    theme_color: "#ffffff",
-    display: "standalone",
-    orientation: "natural",
-    scope: "/",
-    start_url: "/?utm_source=homescreen",
+    id: '/',
+    name: 'Malayalam Stories Hub',
+    short_name: 'Malayalam Stories',
+    description: 'മലയാളം കഥകളും നോവലുകളും',
+    dir: 'auto',
+    lang: 'ml',
+    background_color: '#ffffff',
+    theme_color: '#ffffff',
+    display: 'standalone',
+    orientation: 'natural',
+    scope: '/',
+    start_url: '/?utm_source=homescreen',
     prefer_related_applications: false,
   },
   pwa: {
@@ -22,8 +22,8 @@ export default defineConfig({
   },
   oneSignal: {
     enabled: false,
-    appId: "********-****-****-****-************",
+    appId: '********-****-****-****-************',
     allowLocalhostAsSecureOrigin: true,
   },
-  origin: "https://malayalamstorieshub.blogspot.com",
+  origin: 'https://malayalamstorieshub.blogspot.com',
 });
